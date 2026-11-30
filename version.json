@@ -1,8 +1,8 @@
 {
-  "version": "9.110.0",
-  "notes": "Civilian ships and new god powers",
-  "released": "2026-11-30T11:58:39Z",
+  "version": "9.111.0",
+  "notes": "Powers for every level, and civilian dots on the map",
+  "released": "2026-11-30T12:12:45Z",
   "page": "https://ainewtothegame.itch.io/galactic-observer",
-  "apkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.110.0/Galactic-Observer.apk",
-  "zipUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.110.0/Galactic-Observer-PC.zip"
+  "apkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.111.0/Galactic-Observer.apk",
+  "zipUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.111.0/Galactic-Observer-PC.zip"
 }
