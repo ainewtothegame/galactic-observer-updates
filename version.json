@@ -1,9 +1,8 @@
 {
-  "version": "9.113.0",
-  "notes": "A free demo for itch.io",
-  "released": "2026-11-30T23:48:38Z",
+  "version": "9.114.0",
+  "notes": "Locked update files: one-tap updates for buyers only",
+  "released": "2026-12-01T00:08:45Z",
   "page": "https://ainewtothegame.itch.io/galactic-observer",
-  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.113.0/Galactic-Observer-Demo.apk",
-  "apkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.113.0/Galactic-Observer.apk",
-  "zipUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.113.0/Galactic-Observer-PC.zip"
+  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.114.0/Galactic-Observer-Demo.apk",
+  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.114.0/Galactic-Observer.apk.enc"
 }
