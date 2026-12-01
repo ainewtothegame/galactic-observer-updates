@@ -1,8 +1,8 @@
 {
-  "version": "9.118.0",
-  "notes": "God powers that really do something",
-  "released": "2026-12-01T18:21:43Z",
+  "version": "9.119.0",
+  "notes": "Precursor digs are a real mini game",
+  "released": "2026-12-01T21:18:15Z",
   "page": "https://high-orbit-interactive.itch.io/galactic-observer",
-  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.118.0/Galactic-Observer-Demo.apk",
-  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.118.0/Galactic-Observer.apk.enc"
+  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.119.0/Galactic-Observer-Demo.apk",
+  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.119.0/Galactic-Observer.apk.enc"
 }
