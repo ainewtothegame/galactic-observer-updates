@@ -1,8 +1,8 @@
 {
-  "version": "9.122.0",
-  "notes": "A full sweep of your save: a dead event deck, endless ship trips, and a load-order trap",
-  "released": "2026-12-01T23:06:41Z",
+  "version": "9.123.0",
+  "notes": "Prayers, pleas and court lines read end to end: eight wording slips fixed",
+  "released": "2026-12-01T23:31:35Z",
   "page": "https://high-orbit-interactive.itch.io/galactic-observer",
-  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.122.0/Galactic-Observer-Demo.apk",
-  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.122.0/Galactic-Observer.apk.enc"
+  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.123.0/Galactic-Observer-Demo.apk",
+  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.123.0/Galactic-Observer.apk.enc"
 }
