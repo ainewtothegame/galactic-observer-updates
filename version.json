@@ -1,8 +1,8 @@
 {
-  "version": "9.120.0",
-  "notes": "Fixes from your save: dead worlds, idle demons, and god powers that leave a mark",
-  "released": "2026-12-01T21:56:49Z",
+  "version": "9.121.0",
+  "notes": "Star powers wear off, scholars push the next age, and Ascended peoples never fight",
+  "released": "2026-12-01T22:22:37Z",
   "page": "https://high-orbit-interactive.itch.io/galactic-observer",
-  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.120.0/Galactic-Observer-Demo.apk",
-  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.120.0/Galactic-Observer.apk.enc"
+  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.121.0/Galactic-Observer-Demo.apk",
+  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.121.0/Galactic-Observer.apk.enc"
 }
