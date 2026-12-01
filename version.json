@@ -1,8 +1,8 @@
 {
-  "version": "9.114.2",
-  "notes": "New itch.io name: High Orbit Interactive",
-  "released": "2026-12-01T00:51:52Z",
+  "version": "9.115.0",
+  "notes": "Cosmic lens shows just the worlds; the year is never cut off",
+  "released": "2026-12-01T16:09:54Z",
   "page": "https://high-orbit-interactive.itch.io/galactic-observer",
-  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.114.2/Galactic-Observer-Demo.apk",
-  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.114.2/Galactic-Observer.apk.enc"
+  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.115.0/Galactic-Observer-Demo.apk",
+  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.115.0/Galactic-Observer.apk.enc"
 }
