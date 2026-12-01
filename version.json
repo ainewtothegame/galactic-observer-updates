@@ -1,8 +1,8 @@
 {
-  "version": "9.114.1",
-  "notes": "Uploads try again when itch.io is slow",
-  "released": "2026-12-01T00:15:41Z",
-  "page": "https://ainewtothegame.itch.io/galactic-observer",
-  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.114.1/Galactic-Observer-Demo.apk",
-  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.114.1/Galactic-Observer.apk.enc"
+  "version": "9.114.2",
+  "notes": "New itch.io name: High Orbit Interactive",
+  "released": "2026-12-01T00:51:52Z",
+  "page": "https://high-orbit-interactive.itch.io/galactic-observer",
+  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.114.2/Galactic-Observer-Demo.apk",
+  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.114.2/Galactic-Observer.apk.enc"
 }
