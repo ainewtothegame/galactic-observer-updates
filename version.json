@@ -1,8 +1,8 @@
 {
-  "version": "9.119.0",
-  "notes": "Precursor digs are a real mini game",
-  "released": "2026-12-01T21:18:15Z",
+  "version": "9.120.0",
+  "notes": "Fixes from your save: dead worlds, idle demons, and god powers that leave a mark",
+  "released": "2026-12-01T21:56:49Z",
   "page": "https://high-orbit-interactive.itch.io/galactic-observer",
-  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.119.0/Galactic-Observer-Demo.apk",
-  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.119.0/Galactic-Observer.apk.enc"
+  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.120.0/Galactic-Observer-Demo.apk",
+  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.120.0/Galactic-Observer.apk.enc"
 }
