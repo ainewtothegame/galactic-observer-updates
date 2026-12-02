@@ -1,8 +1,8 @@
 {
-  "version": "9.128.1",
-  "notes": "Observatory no longer hides its own scene; quieter, more varied music",
-  "released": "2026-12-02T14:49:34Z",
+  "version": "9.128.2",
+  "notes": "The Observatory caption steps aside for your menus",
+  "released": "2026-12-02T15:11:17Z",
   "page": "https://high-orbit-interactive.itch.io/galactic-observer",
-  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.128.1/Galactic-Observer-Demo.apk",
-  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.128.1/Galactic-Observer.apk.enc"
+  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.128.2/Galactic-Observer-Demo.apk",
+  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.128.2/Galactic-Observer.apk.enc"
 }
