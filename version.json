@@ -1,8 +1,8 @@
 {
-  "version": "9.127.0",
-  "notes": "Every banner at the top of the screen can be closed",
-  "released": "2026-12-02T03:57:21Z",
+  "version": "9.128.0",
+  "notes": "Nine soundtracks, a first world, an Observatory, legends and a long game",
+  "released": "2026-12-02T13:15:50Z",
   "page": "https://high-orbit-interactive.itch.io/galactic-observer",
-  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.127.0/Galactic-Observer-Demo.apk",
-  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.127.0/Galactic-Observer.apk.enc"
+  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.128.0/Galactic-Observer-Demo.apk",
+  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.128.0/Galactic-Observer.apk.enc"
 }
