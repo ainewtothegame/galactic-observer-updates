@@ -1,8 +1,8 @@
 {
-  "version": "9.126.0",
-  "notes": "Visuals: fights you can follow, the underside of a world, three new kinds of world",
-  "released": "2026-12-02T03:06:34Z",
+  "version": "9.127.0",
+  "notes": "Every banner at the top of the screen can be closed",
+  "released": "2026-12-02T03:57:21Z",
   "page": "https://high-orbit-interactive.itch.io/galactic-observer",
-  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.126.0/Galactic-Observer-Demo.apk",
-  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.126.0/Galactic-Observer.apk.enc"
+  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.127.0/Galactic-Observer-Demo.apk",
+  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.127.0/Galactic-Observer.apk.enc"
 }
