@@ -1,8 +1,8 @@
 {
-  "version": "9.129.1",
-  "notes": "A young world with seas gets a warning before a planet hits it",
-  "released": "2026-12-02T16:38:49Z",
+  "version": "9.130.0",
+  "notes": "Evolution now climbs from cells to animals, and a body must suit its world",
+  "released": "2026-12-02T18:40:54Z",
   "page": "https://high-orbit-interactive.itch.io/galactic-observer",
-  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.129.1/Galactic-Observer-Demo.apk",
-  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.129.1/Galactic-Observer.apk.enc"
+  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.130.0/Galactic-Observer-Demo.apk",
+  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.130.0/Galactic-Observer.apk.enc"
 }
