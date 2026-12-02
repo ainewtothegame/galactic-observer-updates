@@ -1,8 +1,8 @@
 {
-  "version": "9.125.0",
-  "notes": "Rules: three Adversary levels, species holdouts, pulsar powers, sky mining, upkeep",
-  "released": "2026-12-02T02:44:19Z",
+  "version": "9.126.0",
+  "notes": "Visuals: fights you can follow, the underside of a world, three new kinds of world",
+  "released": "2026-12-02T03:06:34Z",
   "page": "https://high-orbit-interactive.itch.io/galactic-observer",
-  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.125.0/Galactic-Observer-Demo.apk",
-  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.125.0/Galactic-Observer.apk.enc"
+  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.126.0/Galactic-Observer-Demo.apk",
+  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.126.0/Galactic-Observer.apk.enc"
 }
