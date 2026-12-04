@@ -1,8 +1,8 @@
 {
-  "version": "9.135.0",
-  "notes": "Smooth motion again; dust near a black hole no longer slows the whole sky",
-  "released": "2026-12-04T16:18:43Z",
+  "version": "9.135.1",
+  "notes": "Far-off worlds no longer shake",
+  "released": "2026-12-04T19:17:36Z",
   "page": "https://high-orbit-interactive.itch.io/galactic-observer",
-  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.135.0/Galactic-Observer-Demo.apk",
-  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.135.0/Galactic-Observer.apk.enc"
+  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.135.1/Galactic-Observer-Demo.apk",
+  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.135.1/Galactic-Observer.apk.enc"
 }
