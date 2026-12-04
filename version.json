@@ -1,8 +1,8 @@
 {
-  "version": "9.132.0",
-  "notes": "The sung songs became voice bites; the shrill track is end-game only",
-  "released": "2026-12-03T12:01:31Z",
+  "version": "9.133.0",
+  "notes": "Faster at speed: clouds and rubble no longer slow every step",
+  "released": "2026-12-04T11:57:04Z",
   "page": "https://high-orbit-interactive.itch.io/galactic-observer",
-  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.132.0/Galactic-Observer-Demo.apk",
-  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.132.0/Galactic-Observer.apk.enc"
+  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.133.0/Galactic-Observer-Demo.apk",
+  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.133.0/Galactic-Observer.apk.enc"
 }
