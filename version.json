@@ -1,10 +1,10 @@
 {
-  "version": "9.138.0",
-  "notes": "The Great Filter says why it came, waits for a world that has machines, and reports what the Hunters do",
-  "released": "2026-12-07T14:23:22Z",
+  "version": "9.139.0",
+  "notes": "The Hunters visibly feed on a world",
+  "released": "2026-12-07T15:05:34Z",
   "page": "https://high-orbit-interactive.itch.io/galactic-observer",
-  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.138.0/Galactic-Observer-Demo.apk",
-  "demoZipUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.138.0/Galactic-Observer-PC-Demo.zip",
-  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.138.0/Galactic-Observer.apk.enc",
-  "zipEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.138.0/Galactic-Observer-PC.zip.enc"
+  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.139.0/Galactic-Observer-Demo.apk",
+  "demoZipUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.139.0/Galactic-Observer-PC-Demo.zip",
+  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.139.0/Galactic-Observer.apk.enc",
+  "zipEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.139.0/Galactic-Observer-PC.zip.enc"
 }
