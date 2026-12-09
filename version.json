@@ -1,10 +1,10 @@
 {
-  "version": "9.140.0",
-  "notes": "Worlds fight back against invaders, and battles are watchable",
-  "released": "2026-12-09T16:53:46Z",
+  "version": "9.141.0",
+  "notes": "Powers leave marks, and bodies change over generations",
+  "released": "2026-12-09T17:12:34Z",
   "page": "https://high-orbit-interactive.itch.io/galactic-observer",
-  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.140.0/Galactic-Observer-Demo.apk",
-  "demoZipUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.140.0/Galactic-Observer-PC-Demo.zip",
-  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.140.0/Galactic-Observer.apk.enc",
-  "zipEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.140.0/Galactic-Observer-PC.zip.enc"
+  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.141.0/Galactic-Observer-Demo.apk",
+  "demoZipUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.141.0/Galactic-Observer-PC-Demo.zip",
+  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.141.0/Galactic-Observer.apk.enc",
+  "zipEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.141.0/Galactic-Observer-PC.zip.enc"
 }
