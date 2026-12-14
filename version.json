@@ -1,10 +1,10 @@
 {
-  "version": "9.165.0",
-  "notes": "The chronicler (developer switch only)",
-  "released": "2026-12-14T12:39:48Z",
+  "version": "9.166.0",
+  "notes": "The Realm opens",
+  "released": "2026-12-14T16:55:53Z",
   "page": "https://high-orbit-interactive.itch.io/galactic-observer",
-  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.165.0/Galactic-Observer-Demo.apk",
-  "demoZipUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.165.0/Galactic-Observer-PC-Demo.zip",
-  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.165.0/Galactic-Observer.apk.enc",
-  "zipEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.165.0/Galactic-Observer-PC.zip.enc"
+  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.166.0/Galactic-Observer-Demo.apk",
+  "demoZipUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.166.0/Galactic-Observer-PC-Demo.zip",
+  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.166.0/Galactic-Observer.apk.enc",
+  "zipEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.166.0/Galactic-Observer-PC.zip.enc"
 }
