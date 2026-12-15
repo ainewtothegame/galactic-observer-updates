@@ -1,10 +1,10 @@
 {
-  "version": "9.170.0",
-  "notes": "Laws of succession and the fall from the throne",
-  "released": "2026-12-15T04:59:32Z",
+  "version": "9.170.2",
+  "notes": "Works that matter",
+  "released": "2026-12-15T13:49:51Z",
   "page": "https://high-orbit-interactive.itch.io/galactic-observer",
-  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.170.0/Galactic-Observer-Demo.apk",
-  "demoZipUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.170.0/Galactic-Observer-PC-Demo.zip",
-  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.170.0/Galactic-Observer.apk.enc",
-  "zipEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.170.0/Galactic-Observer-PC.zip.enc"
+  "demoApkUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.170.2/Galactic-Observer-Demo.apk",
+  "demoZipUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.170.2/Galactic-Observer-PC-Demo.zip",
+  "apkEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.170.2/Galactic-Observer.apk.enc",
+  "zipEncUrl": "https://github.com/ainewtothegame/galactic-observer-updates/releases/download/v9.170.2/Galactic-Observer-PC.zip.enc"
 }
